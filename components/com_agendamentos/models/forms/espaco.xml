@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+
+              <field name="id" type="text" default="0" label="COM_AGENDAMENTOS_FORM_LBL_ESPACO_ID"
+            readonly="true" class="readonly"
+            description="JGLOBAL_FIELD_ID_DESC" /> 
+
+       <field name="id_tipo_agendamento" type="text" size="40" class="inputbox"
+        
+            label="COM_AGENDAMENTOS_FORM_LBL_ESPACO_ID_TIPO_AGENDAMENTO"
+            description="COM_AGENDAMENTOS_FORM_DESC_ESPACO_ID_TIPO_AGENDAMENTO" 
+        
+        
+         required="true" 
+        filter="safehtml" /> 
+
+       <field name="nome_espaco" type="text" size="40" class="inputbox"
+        
+            label="COM_AGENDAMENTOS_FORM_LBL_ESPACO_NOME_ESPACO"
+            description="COM_AGENDAMENTOS_FORM_DESC_ESPACO_NOME_ESPACO" 
+        
+        
+         required="true" 
+        filter="safehtml" /> 
+
+       <field name="created_by" type="createdby" default="" 
+            label="COM_AGENDAMENTOS_FORM_LBL_ESPACO_CREATED_BY"
+            description="COM_AGENDAMENTOS_FORM_DESC_ESPACO_CREATED_BY"  />
+
+	</fieldset>
+
+</form>

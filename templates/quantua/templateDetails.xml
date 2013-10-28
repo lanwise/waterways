@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE install PUBLIC "-//Joomla! 1.6//DTD template 1.0//EN" "http://www.joomla.org/xml/dtd/1.6/template-install.dtd">
+<extension	version="3.0" type="template" client="site">	
+<name>quantua</name>	
+<creationDate>mai 2013</creationDate>	
+<author>globbers</author>	
+<authorEmail>globbers@hotmail.fr</authorEmail>	
+<authorUrl>http://www.globbersthemes.com</authorUrl>	
+<copyright>Copyright (C) 2008 - 2012 globbersthemes, Inc. All rights reserved.</copyright>	
+<license>globbersthemes LICENSE</license>	
+<version>2.5.0</version>	
+<description>	        
+ <![CDATA[<h1> QUANTUA joomla template </h1>
+	    
+			<br /><br />]]>
+</description>	
+
+<files>		
+<folder>html</folder>		
+<folder>css</folder>		
+<folder>images</folder>		
+<folder>js</folder>		
+<filename>index.php</filename>		
+<filename>template.php</filename>		
+<filename>favicon.ico</filename>		
+<filename>templateDetails.xml</filename>		
+<filename>template_thumbnail.png</filename>	
+</files>
+
+<positions>		
+<position>position-0</position>		
+<position>position-1</position>		
+<position>position-2</position>		
+<position>position-3</position>		
+<position>position-4</position>		
+<position>position-5</position>		
+<position>position-6</position>		
+<position>position-7</position>		
+<position>position-8</position>		
+<position>position-9</position>		
+<position>position-10</position>		
+<position>position-11</position>		
+<position>position-main</position>
+</positions>
+
+<config>		
+
+<fields name="params" >	            
+<fieldset name="advanced">
+<field type="spacer" class="text" label="&lt;b style='color:red;'&gt;Background image parametter:&lt;/b&gt;&lt;/a&gt;" />
+<field name="bodybackground" type="media" label="Upload image background" description="select an image" default="templates/quantua/images/bg.jpg"/>
+ <field type="spacer" class="text" label="&lt;b style='color:red;'&gt;Size images slideshow must be 1920px to 500px:! !&lt;/b&gt;&lt;/a&gt;" />			
+ <field name="image1" type="media" label="Upload image 1" description="select an image" default="templates/quantua/images/slide1.jpg"/>			
+ <field name="image2" type="media" label="Upload image 2" description="select an image" default="templates/quantua/images/slide2.jpg"/>		
+ <field name="image3" type="media" label="Upload image 3" description="select an image" default="templates/quantua/images/slide3.jpg"/> 
+ <field type="spacer" class="text" label="&lt;b style='color:red;'&gt;Size image logo sitename must be 440px to 177px:! !&lt;/b&gt;&lt;/a&gt;" />			
+ <field name="logo" type="media" label="Upload image for sitename" description="select an image" default="templates/quantua/images/logo.png"/>	
+ 
+ </fieldset>			
+ </fields>		
+ </config>
+ </extension>

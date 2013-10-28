@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="1.6" type="plugin" group="content" method="upgrade">
+	<name>Content - BonckoWall ImageWall</name>
+	<author>boncko</author>
+	<creationDate>2009</creationDate>
+	<authorEmail>boncko@libero.it</authorEmail>
+	<authorUrl>boncko.it</authorUrl>
+	<version>2.9.0</version>
+	<description>BONCKOWALL_PLUGIN</description>
+	<license>GNU/GPL http://www.gnu.org/copyleft/gpl.html</license>
+	<files>
+		<filename plugin="plgBonckoWall">plgBonckoWall.php</filename>
+		<filename>index.html</filename>
+		<filename>gpl.txt</filename>
+		<folder>BonckoWall</folder>
+		<folder>language</folder>
+		<folder>BonckoLib</folder>
+		<folder>img</folder>		
+	</files>
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="plugins/content/plgBonckoWall/BonckoLib">
+				<field 	name="introtop"
+				       	label="" 
+				       	type="bonckoform" 
+				       	view="separator"
+					   	  bonkotxt="BONCKOWALL_INTROTOP" />
+				<field 	name="width" 
+						    type="text" 
+						    default="500" 
+						    size="5"
+						    label="BONCKOWALL_WIDTH"
+						    description="BONCKOWALL_WIDTH_DESC" />
+				<field  name="height" 
+						    type="text" 
+						    default="400" 
+						    size="5"
+						    label="BONCKOWALL_HEIGHT" 
+					    	description="BONCKOWALL_HEIGHT" />
+				<field  name="align" 
+						    type="list" 
+						    default="center" 
+						    label="BONCKOWALL_ALLINEAMENTO"
+						    description="BONCKOWALL_ALLINEAMENTO_DESC">
+						    <option value="center">BONCKOWALL_CENTRO</option>
+						    <option value="left">BONCKOWALL_SINISTRA</option>
+						    <option value="right">BONCKOWALL_DESTRA</option>
+				</field>
+				<field 	name="source" 
+						    type="list" 
+						    default="0" 
+						    label="BONCKOWALL_SOURCE"
+						    description="BONCKOWALL_SOURCE_DESC">
+						    <option value="0">BONCKOWALL_LOCALE</option>
+						    <option value="8">Picasa Only Proo VErsion</option>
+						    <option value="8">Flickr Only Proo VErsion</option>
+						    <option value="8">YouTubeOnly Proo VErsion </option>
+				</field>
+		</fieldset>
+		<fieldset name="SOURCELOCAL" addfieldpath="plugins/content/plgBonckoWall/BonckoLib" >			
+				<field name="introl"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_INTROLOC" />	
+<!--  sorgente  -->				
+        <field 	name="rootfolder" 
+					   	  type="text" default="/images"
+					  	  size="50" 
+					  	  label="BONCKOWALL_ROOTF" 
+					  	  description="BONCKOWALL_ROOTF_DESC" />				
+				<field 	name="sortorder" 
+						    type="list" 	
+								default="0" 
+								label="BONCKOWALL_SORT"
+								description="BONCKOWALL_SORT_DESC">
+								<option value="0">BONCKOWALL_NESSUNO</option>
+								<option value="1">BONCKOWALL_NOME_ASCEND</option>
+								<option value="2">BONCKOWALL_PATH_ASCEND</option>
+								<option value="3">BONCKOWALL_DATE_ASCEND</option>
+								<option value="4">BONCKOWALL_DATE_DESCEND</option>
+								<option value="6">BONCKOWALL_NOME_DESCEND</option>
+								<option value="5">BONCKOWALL_RANDOM</option>
+				</field>
+				<field  name="itemGUID" 
+						    type="text" 
+						    default="" 
+						    size="2"
+						    label="BONCKOWALL_GUID" 
+						    description="BONCKOWALL_GUID_DESC" />
+				<field 	name="showLink" 
+						    type="list" 
+						    default="1" 
+						    label="BONCKOWALL_SLINK"
+						    description="BONCKOWALL_SLINK_DESC">
+						    <option value="0">BONCKOWALL_NO</option>
+						    <option value="1">BONCKOWALL_IMG</option>
+						    <option value="2">BONCKOWALL_PERSONALIZZATO</option>
+						    <option value="3">BONCKOWALL_FISSO</option>
+				</field>					
+				<field name="targetURL" 
+						   type="text" 	
+						   default="http://www.boncko.it"
+						   size="128" 	
+						   label="BONCKOWALL_FIXL" 
+						   description="BONCKOWALL_FIXL_DESC" />				
+<!--				<field 	name="link" 
+						    type="text" 
+						    default="" 
+					 	    size="50"
+						    label="BONCKOWALL_LNK_IMG"
+						    description="BONCKOWALL_LNK_IMG_DESC" />				  	  -->
+				<field 	name="playico" type="text"
+   					   	default="/plugins/content/plgBonckoWall/BonckoWall/images/play.jpg"
+	 					    size="50" 
+						    label="BONCKOWALL_PLAYI" 
+						    description="BONCKOWALL_PLAYI_DESC" />
+			</fieldset>
+			<fieldset name="SOURCESHARE" addfieldpath="modules/mod_bonckoWall/BonckoLib" >
+				<field name="introshare"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_INTROSHARE_BASE" />
+				<field name="introsharep"
+					     label=""
+					     type="bonckoform"
+					     view="separator2" 
+					     bonkotxt="BONCKOWALL_INTROPICASA_PLG" />
+				<field name="pkey" 
+						   type="bonckoform" 
+						   default="album"
+						   size="1" 
+						   view="picasa" 
+						   label="BONCKOWALL_CHIAVE"
+						   disable="true"
+						   description="BONCKOWALL_CHIAVE_DESC" /> 
+				<field name="pvalue" 
+						   type="text" 
+						   default="bonckone" 
+						   size="50" 
+						   disabled="false"
+						   label="BONCKOWALL_UTENTE"
+						   description="" />
+				<field name="pvalue2" 
+						   type="text" 
+						   disabled="false"
+						   default="LaghiAlpini" 
+						   label="BONCKOWALL_ALBUM"
+						   description="BONCKOWALL_ALBUM_DESC" />	
+				<field name="introsharef"
+					     label=""
+					     type="bonckoform"
+					     view="separator2" 
+					     bonkotxt="BONCKOWALL_INTROFLIKR_PLG" />
+				<field name="fkey" 
+						   type="bonckoform" 
+						   view="flikr"
+						   default="album" 
+						   disable="true"
+						   label="BONCKOWALL_CHIAVE"
+						   description="BONCKOWALL_CHIAVE_DESC" >
+				</field>
+				<field name="fvalue" 
+						   type="text" 
+						   disabled="false"
+						   default="55872338@N02" 
+						   size="50" 
+						   label="BONCKOWALL_UTENTE"
+						   description="" />
+				<field name="fvalue2" 
+					     disabled="false"
+						   type="text" 
+						   default="" 
+						   size="50" 
+						   label="BONCKOWALL_ALBUM"
+						   description="BONCKOWALL_ALBUM_DESC" />
+						   
+				<field name="introsharey"
+					     label=""
+					     type="bonckoform"
+					     view="separator2" 
+					     bonkotxt="BONCKOWALL_INTROYTUBE_PLG" />						   
+				<field name="ykey" 
+						   type="bonckoform" 
+						   default="" 
+						   size="1" 
+						   view="ytube" 
+						   disable="true"
+						   label="BONCKOWALL_CHIAVE"
+						   description="BONCKOWALL_CHIAVE_DESC" />
+				<field name="yvalue" 
+						   type="text" 
+						   default="bonckone" 
+						   size="50" 
+						   disabled="false"
+						   label="BONCKOWALL_USER"
+						   description="BONCKOWALL_VALORE_DESC" />						   			
+		  </fieldset>
+<!--LayOut-->
+			<fieldset name="LAYOUT_OPTION" addfieldpath="plugins/content/plgBonckoWall/BonckoLib" >
+				<field name="introcolor"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_COLOR" />	
+				<field name="transparent" 
+  					     type="radio" 
+						 default="0"
+					     label="BONCKOWALL_TRANSPARENT" 
+					   	 description="BONCKOWALL_TRANSPARENT_DESC">
+						<option value="1">BONCKOWALL_SI</option>
+						<option value="0">BONCKOWALL_NO</option>						 
+				</field>						 
+				<field name="backgroundColor" 
+  						 type="text" 
+						   default="#000000"
+						   size="7" 
+						   label="BONCKOWALL_BACK" 
+						   description="BONCKOWALL_BACK_DESC" />
+				<field name="backgroundImage" 
+						   type="media" 
+						   default="" 
+		
+						   label="BONCKOWALL_BACKIMG" 
+						   description="BONCKOWALL_BACKIMG_DESC" />
+				<field name="glowColor" 
+						   type="text" 
+						   default="#000000" 
+						   size="7"
+						   label="BONCKOWALL_GLOW"
+						   description="BONCKOWALL_GLOW_DESC" />						   
+				<field name="style" 
+						   type="list" 
+						   default="none" 
+						   label="BONCKOWALL_STILE"
+						   description="BONCKOWALL_STILE_DESC">
+						   <option value="none">BONCKOWALL_NESSUNO</option>
+						   <option value="black">BONCKOWALL_NERO</option>
+						   <option value="dark">BONCKOWALL_SCURO</option>
+						   <option value="light">BONCKOWALL_CHIARO</option>
+						   <option value="white">BONCKOWALL_BIANCO</option>
+				</field>
+				<field name="introsize"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_SIZE" />	   
+				<field name="descriptionHeight" 
+					  	 type="text" 
+						   default="50"
+						   size="3" 
+						   label="BONCKOWALL_DIM_TXT"
+						   description="BONCKOWALL_DIM_TXT_DESC" />
+				<field name="cellBorder" 
+						   type="text" 
+						   default="0" 
+						   size="1"
+						   label="BONCKOWALL_BORDER" 
+						   description="BONCKOWALL_BORDER_DESC"/>
+				<field name="cellWidth" 
+						   type="text" 
+						   default="430" 
+						   size="3"
+						   label="BONCKOWALL_CELLW" 
+						   description="BONCKOWALL_CELLW_DESC" />
+				<field name="cellHeight" 
+						   type="text" 
+						   default="300" 
+						   size="3"
+						   label="BONCKOWALL_CELLH" 
+						   description="BONCKOWALL_CELLH" />
+				<field name="cellSpacingX" 
+						   type="text" 
+						   default="0.18" 
+						   size="4"
+						   label="BONCKOWALL_CELLSPX"
+						   description="BONCKOWALL_CELLSPX_DESC" />
+				<field name="cellSpacingY" 
+						   type="text" 
+						   default="0.18" 
+						   size="4"
+						   label="BONCKOWALL_CELLSPY"
+						   description="BONCKOWALL_CELLSPY_DESC" />
+				<field name="numRows" 
+						   type="list" 
+						   default="3" 
+						   size="1"
+						   label="BONCKOWALL_NUMR" 
+						   description="BONCKOWALL_NUMR_DESC">
+						<option value="1">1</option>
+						<option value="2">2</option>
+						<option value="3">3</option>
+						<option value="4">4</option>
+						<option value="5">5</option>
+						<option value="6">6</option>
+						<option value="7">7</option>
+				</field>
+<!--effetti-->			
+				<field name="introeffect"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_EFFECT" />
+				<field name="intro" 
+						   type="list" 
+						   default="1" 
+						   size="1"
+						   label="BONCKOWALL_INTRO" 
+						   description="BONCKOWALL_INTRO_DESC">
+						<option value="appear">appear</option>
+						<option value="zoomIn">Zoom In</option>
+						<option value="scrollLeft">Scroll Left</option>
+				</field>					     
+				<field name="showChrome" 
+   						 type="radio" 
+						   default="1"
+						   label="BONCKOWALL_SC" 
+						   description="BONCKOWALL_SC_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showDescription" 
+						   type="radio" 
+						   default="1"
+						   label="BONCKOWALL_SD" 
+						   description="BONCKOWALL_SD_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showTitles" 
+					     type="radio" 
+					     default="1" 
+					     label="BONCKOWALL_ST"
+						   description="BONCKOWALL_ST_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showReflections" 
+						   type="radio" 
+						   default="1"
+					     label="BONCKOWALL_SR" 
+					   	 description="BONCKOWALL_SR_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+<!--				<field  name="backgroundMusic" 
+					  type="text"
+						default=" "
+						size="128" 
+						label="BONCKOWALL_MUSIC"
+						description="BONCKOWALL_MUSIC_DESC" />-->
+				<field name="introb"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_BUTTON" />
+				<field name="showEmbed" 
+						   type="radio" 
+						   default="1" 
+						   label="BONCKOWALL_SE"
+						   description="BONCKOWALL_SE_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showItemEmbed" 
+						   type="radio" 
+						   default="1"
+						   label="BONCKOWALL_SIE"
+						   description="BONCKOWALL_SIE_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showSearch" 
+						   type="radio" 
+						   default="1"
+						   label="BONCKOWALL_SS" 
+						   description="BONCKOWALL_SS_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="showNavArrows" 
+						   type="radio" 
+						   default="1"
+						   label="BONCKOWALL_SNA" 
+						   description="BONCKOWALL_SNA_DESC">
+						   <option value="1">BONCKOWALL_SI</option>
+						   <option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field name="imageURL" 
+					     type="text"
+						   default="/plugins/content/plgBonckoWall/BonckoWall/images/boncko.jpg"
+						   size="128" 
+						   label="BONCKOWALL_LOGOIMG_URL"
+						   description="BONCKOWALL_LOGOIMG_URL_DESC" />
+
+				<field 	name="linkTarget" 
+						    type="radio" 
+						    default="1" 
+						    label="BONCKOWALL_LNKT"
+						    description="BONCKOWALL_LNKT_DESC">
+						    <option value="_blank">BONCKOWALL_NEW_P</option>
+						    <option value="_top">BONCKOWALL_SAME_P</option>
+				</field>
+				<field  name="introText" 
+						    type="radio" 
+						    default="1" 
+						    label="BONCKOWALL_INTROE"
+						    description="BONCKOWALL_INTROE_DESC">
+						    <option value="0">BONCKOWALL_NO</option>
+						    <option value="1">BONCKOWALL_SI</option>
+				</field>
+<!--  Advanced -->
+			</fieldset>
+			<fieldset name="advanced" addfieldpath="plugins/content/plgBonckoWall/BonckoWall">					
+				<field name="introadv"
+					     label=""
+					     type="bonckoform"
+					     view="separator" 
+					     bonkotxt="BONCKOWALL_ADV" />
+				<field  name="localswf" 
+						type="radio" 
+						default="0" 
+						label="BONCKOWALL_LOCALSWF"
+						description="BONCKOWALL_LOCALSWF_DESC">
+						<option value="1">BONCKOWALL_SI</option>
+						<option value="0">BONCKOWALL_NO</option>
+				</field>					     
+				<field name="cssClassSuffix" 
+						   type="text" 
+						   default="" 
+						   size="50"
+						   label="BONCKOWALL_CSS" 
+						   description="BONCKOWALL_CSS_DESCsuffisso classe bonckolen per css" />
+				<field  name="feedExt" 
+						type="text" 
+						default="rss" 
+						size="4"
+						label="BONCKOWALL_FEED_EXT" 
+						description="BONCKOWALL_FEED__EXT_DESC" />
+				<field  name="resetRss" 
+						type="radio" 
+						default="1" 
+						label="BONCKOWALL_RSS"
+						description="BONCKOWALL_RSS_DESC">
+						<option value="1">BONCKOWALL_SI</option>
+						<option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field 	name="browseChache" 	
+						type="radio" 
+						default="1"
+						label="BONCKOWALL_CACHE" 
+						description="BONCKOWALL_CACHE_DESC">
+						<option value="1">BONCKOWALL_SI</option>
+						<option value="0">BONCKOWALL_NO</option>
+				</field>
+				<field 	name="prefix" 
+						type="text" 
+						default="THUMB" 
+						size="50"
+						label="BONCKOWALL_EXCLUDEIMG"
+						description="BONCKOWALL_EXCLUDEIMG_DESC" />
+				<field  name="crossdomain" 
+						type="radio" 
+						default="1"
+						label="BONCKOWALL_CROSSDOMAIN" 
+						description="BONCKOWALL_CROSSDOMAIN">
+						<option value="0">BONCKOWALL_DISABILITATO</option>
+						<option value="1">BONCKOWALL_ABILITATO</option>
+				</field>
+				<field 	name="debug" 
+						type="radio" 
+						default="0" 
+						label="BONCKOWALL_DEBUG"
+						description="BONCKOWALL_DEBUG_DESC">
+						<option value="0">BONCKOWALL_DISABILITATO</option>
+						<option value="1">BONCKOWALL_ABILITATO</option>
+					</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

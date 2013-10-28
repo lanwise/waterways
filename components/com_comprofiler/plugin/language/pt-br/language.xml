@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cbinstall version="1.0" type="plugin" group="language">
+	<name>pt-BR</name>
+	<author>Plinio Mabesi</author>
+	<creationDate>08-22-2012</creationDate>
+	<copyright>(C) 2012 Mabesi.com</copyright>
+	<license>http://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU/GPL version 2</license>
+	<authorEmail>webmaster@mabesi.com</authorEmail>
+	<authorUrl>www.mabesi.com</authorUrl>
+	<version>1.8</version>
+	<description><![CDATA[
+      <strong><img width="240px" src="http://www.joomlapolis.com/images/stories/cb-181.jpg" alt="Community Builder 1.8" /></strong><br />
+      <h2 style="color:#17A1D8;">Pacote de Idioma (pt-BR) da Interface do CB 1.8 para Joomla 2.5</h2>
+      <br />
+	  <p>Você acabou de instalar o pacote A - idioma da interface do CB 1.8!</p>
+      <p>O pacote de idioma para os menus do Community Builder em Joomla 2.5 deve ser instalado como extensão do Joomla:
+      <ol>
+      <li>Menu Extensões => Gerenciador de Extensões</li>
+      <li>Aba Instalar => Enviar Pacote de Arquivos => Selecionar arquivo... </li>
+      <li>Escolha o pacote B - Idioma de Menus (cb18_pt-BR_packB_admin_menu.zip) => Upload & Instalar</li>
+      </ol>
+      </p>
+      <p>Para realizar esta instalação agora, clique aqui: <a href="index.php?option=com_installer">Gerenciador de extensões: Instalar</a></p>
+ 	  <br />
+	  <hr>
+	  <center>
+      <p>Este pacote de idioma é uma cortesia de:</p>
+	  <a href="http://www.mabesi.com" target="_blank" title="Mabesi.com" />
+		<img width="300px" src="http://www.mabesi.com/images/logo.png" alt="Mabesi.com - O poder do conhecimento em suas mãos!" /><br />
+		<br />
+		Artigos, Downloads, Fórum e muito mais!!!<br />
+		www.mabesi.com<br />
+		<br />
+		Clique aqui faça-nos uma visita...
+	  </a>
+	  </center>
+	  <br />
+	  <br />	  
+      ]]></description>
+	<files>
+		<filename plugin="language">language.php</filename>
+		<filename>index.html</filename>
+		<filename>admin_language.php</filename>
+		<filename>cbteamplugins_language.php</filename>
+		<filename>calendar-locals.js</filename>
+    <filename>images/index.html</filename>
+		<filename>images/nophoto.jpg</filename>
+    <filename>images/pendphoto.jpg</filename>
+    <filename>images/tnnophoto.jpg</filename>
+    <filename>images/tnpendphoto.jpg</filename>
+	</files>
+    <params>
+    </params>
+	<database>
+	</database>
+</cbinstall>

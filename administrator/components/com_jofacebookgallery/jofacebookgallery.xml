@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+	<name>jofacebookgallery</name>
+	<author>http://www.joomcore.com/</author>
+	<creationDate>24th January, 2013</creationDate>
+	<copyright>http://www.joomcore.com. All rights reserved.</copyright>
+	<authorEmail>contact@joomcore.com</authorEmail>
+	<authorUrl>http://www.joomcore.com/</authorUrl>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>3.0.1</version>
+	<description>JO Facebook gallery version 3.0 for Joomla 1.6, 1.7, 2.5, 3.x installed successfully. This Component connect with facebook allows users manage albums and photos in Facebook embed to their site</description>
+	<install>
+	    	<sql>
+	        	<file driver="mysql" charset="utf8">sql/install.sql</file>
+	  	</sql>
+  	</install>
+	<uninstall>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/uninstall.sql</file>
+		</sql>
+	</uninstall>	
+	<files folder="site">
+			<folder>assets</folder>
+			<folder>controllers</folder>	
+			<folder>language</folder>
+			<folder>libraries</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<filename>controller.php</filename>
+			<filename>index.html</filename>		
+			<filename>jofacebookgallery.php</filename>
+			<filename>router.php</filename>
+    </files>
+	<administration>
+		<menu img="components/com_jofacebookgallery/assets/images/icon-16-jofacebookgallery.png" link="option=com_jofacebookgallery&amp;view=dashboard" 
+			view="dashboard" alt="dashboard/dashboard">JOFACEBOOKGALLERY</menu>
+		<submenu>
+			<menu img="components/com_jofacebookgallery/assets/images/icon-16-dashboard.png" link="option=com_jofacebookgallery&amp;view=dashboard"
+				 view="dashboard" alt="dashboard/dashboard">DASHBOARD</menu>
+			<menu img="components/com_jofacebookgallery/assets/images/icon-16-albums.png" link="option=com_jofacebookgallery&amp;view=albums"
+				 view="albums" alt="albums/albums">ALBUMS</menu>
+			<menu img="components/com_jofacebookgallery/assets/images/icon-16-category.png" link="option=com_jofacebookgallery&amp;view=categories"
+				 view="categories" alt="category/category">CATEGORIES</menu>				 
+			<menu img="components/com_jofacebookgallery/assets/images/icon-16-accounts.png" link="option=com_jofacebookgallery&amp;view=accounts"
+				view="accounts" alt="accounts/accounts">ACCOUNTS</menu>
+			<menu img="components/com_jofacebookgallery/assets/images/icon-16-config.png" link="option=com_jofacebookgallery&amp;view=settings"
+				alt="settings/settings">SETTINGS</menu>
+		</submenu>
+		<files folder="admin">			
+			<folder>assets</folder>
+			<folder>controllers</folder>	
+			<folder>helpers</folder>	
+			<folder>language</folder>
+			<folder>libraries</folder>
+			<folder>models</folder>
+			<folder>sql</folder>
+			<folder>tables</folder>
+			<folder>views</folder>
+			<filename>access.xml</filename>
+			<filename>controller.php</filename>
+			<filename>index.html</filename>		
+			<filename>jofacebookgallery.php</filename>
+		</files>
+	</administration>
+</extension>
+

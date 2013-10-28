@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="List Album in a Category" option="List Album in a Category">
+		<help
+			key="JHELP_MENUS_MENU_ITEM_JOFACEBOOKGALLERY_CATEGORY"
+		/>
+		<message>
+			<![CDATA[This view display album of category]]>
+		</message>
+	</layout>
+
+	<!-- Add fields to the request variables for the layout. -->
+	<fields	name="request"	addfieldpath="/administrator/components/com_jofacebookgallery/models/fields">
+		<fieldset name="request">
+			<field
+				name="id" type="fcategory"
+				default="0"
+				label="Select category"
+				description="Select category"
+				extension="com_jofacebookgallery"
+				required="true"
+			/>			
+		</fieldset>
+	</fields>
+</metadata>

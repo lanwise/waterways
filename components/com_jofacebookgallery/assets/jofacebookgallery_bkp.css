@@ -1,0 +1,442 @@
+/*------------------------------------------------------------------------
+# com_jofacebookgallery - JO Facebook Gallery Component for Joomla 1.6, 1.7, 2.5, 3.x
+# ------------------------------------------------------------------------
+# author: http://www.joomcore.com
+# copyright Copyright (C) 2011 Joomcore.com. All Rights Reserved.
+# @license - http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL
+# Websites: http://www.joomcore.com
+# Technical Support:  Forum - http://www.joomcore.com/Support
+-------------------------------------------------------------------------*/
+
+#jofacebookgallery {
+    color: #8D8D8D;
+    font: 12px Arial;
+}
+
+#jofacebookgallery div.jofacebookgallery-title {
+	/*border-bottom: 1px solid #DDDDDD;*/
+	color: #202020;
+	font-family: 'open sans',arial, helvetica , sans-serif;
+	font-weight: bold;
+	/*font-size:30px;*/
+	margin-bottom: 5px;
+	padding-bottom: 5px;
+	float: left;
+	width: 100%;
+}
+
+#jofacebookgallery div.jofacebookgallery-title h1{
+	float:left;
+	width:150px;
+}
+
+#jofacebookgallery div.jofacebookgallery-header-return {
+    background: url("images/jo_light_item_return_icon.png") no-repeat scroll left center transparent;
+    float: right;
+    padding: 5px 0 5px 20px;
+}
+
+#jofacebookgallery div.jofacebookgallery-header {
+    margin-bottom: 7px;
+    overflow: hidden;
+	float: left;
+	width: 100%;
+}
+
+.jo-facebookalbum,
+.jo-facebookimages{
+	clear: both;
+	padding-left:15px;
+}
+/*#jofacebookgallery div.jofacebookgallery-header-total {
+    float: left;
+}*/
+
+
+#jofacebookgallery div.jofacebookgallery-stats-date {
+    background: url("images/jo_light_item_date_icon.png") no-repeat scroll 0 4px transparent;
+    float: left;
+    padding: 5px 0 5px 20px;
+}
+
+#jofacebookgallery div.jofacebookgallery-header-return a {
+    color: #707070;
+    text-decoration: underline;
+}
+
+#jofacebookgallery div.jofacebookgallery-item {
+    float: left;
+    margin: 0 20px 20px 0;
+    overflow: hidden;
+}
+
+#jofacebookgallery table.jofacebookgallery-table {
+    border-collapse: collapse;
+    margin-bottom: 0px;
+}
+
+#jofacebookgallery table,
+table.jofacebookgallery-image-info tr,
+table.jofacebookgallery-image-info td,
+table#jo-album-list tr,
+table#jo-album-list td,
+#jofacebookgallery table.jofacebookgallery-table td,
+#jofacebookgallery table.jofacebookgallery-table tr {
+    padding: 0;
+    border: none;
+    background: none;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-top-left {
+    background: url("images/jo_light_table_small_top_left.png") no-repeat scroll right bottom transparent;
+    height: 8px;
+    width: 8px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-top-right {
+    background: url("images/jo_light_table_small_top_right.png") no-repeat scroll left bottom transparent;
+    height: 8px;
+    width: 8px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-top-mid div.jofacebookgallery-back2 {
+    background: url("images/jo_light_galleries_back2_top_bg.png") no-repeat scroll left 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-top-mid div.jofacebookgallery-back1 {
+    background: url("images/jo_light_galleries_back1_top_bg.png") no-repeat scroll right 0 transparent;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-top-mid div.jofacebookgallery-gradient {
+    background: url("images/jo_light_table_small_top_mid.png") repeat-x scroll 0 bottom transparent;
+    height: 8px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-left div.jofacebookgallery-back2 {
+    background: url("images/jo_light_galleries_back2_left_bg.png") no-repeat scroll 0 bottom transparent;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-left div.jofacebookgallery-back1 {
+    background: url("images/jo_light_galleries_back1_left_bg.png") no-repeat scroll 0 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-left div.jofacebookgallery-gradient {
+    background: url("images/jo_light_table_small_mid_left.png") repeat-y scroll right 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-mid {
+    background: none repeat scroll 0 0 #FFFFFF;
+    padding: 3px;
+}
+#jofacebookgallery div.jofacebookgallery-image {
+}
+#jofacebookgallery div.jofacebookgallery-image a {
+    display: block;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-right div.jofacebookgallery-back2 {
+    background: url("images/jo_light_galleries_back2_right_bg.png") no-repeat scroll 0 0 transparent;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-right div.jofacebookgallery-back1 {
+    background: url("images/jo_light_galleries_back1_right_bg.png") no-repeat scroll 0 bottom transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-mid-right div.jofacebookgallery-gradient {
+    background: url("images/jo_light_table_small_mid_right.png") repeat-y scroll 0 0 transparent;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-bottom-left {
+    background: url("images/jo_light_table_small_bottom_left.png") no-repeat scroll right top transparent;
+    height: 5px;
+    width: 4px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-bottom-mid div.jofacebookgallery-back2 {
+    background: url("images/jo_light_galleries_back2_bottom_bg.png") no-repeat scroll right 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-bottom-mid div.jofacebookgallery-back1 {
+    background: url("images/jo_light_galleries_back1_bottom_bg.png") no-repeat scroll 0 0 transparent;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-bottom-mid div.jofacebookgallery-gradient {
+    background: url("images/jo_light_table_small_bottom_mid.png") repeat-x scroll 0 0 transparent;
+    height: 8px;
+}
+#jofacebookgallery table.jofacebookgallery-table-small td.jofacebookgallery-td-bottom-right {
+    background: url("images/jo_light_table_small_bottom_right.png") no-repeat scroll left top transparent;
+    height: 5px;
+    width: 4px;
+}
+
+#jofacebookgallery div.jofacebookgallery-name a {
+    color: #000000;
+    display: block;
+    font: bold 14px Arial;
+    margin: 5px 0 2px 7px;
+    text-decoration: none;
+}
+#jofacebookgallery div.jofacebookgallery-author, #jofacebookgallery div.jofacebookgallery-date {
+    font: 11px Arial;
+    padding-left: 7px;
+}
+/*Album*/
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-top-left {
+    background: url("images/jo_light_table_small_top_left.png") no-repeat scroll right bottom transparent;
+    height: 3px;
+    width: 4px;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-top-mid {
+    background: url("images/jo_light_table_small_top_mid.png") repeat-x scroll 0 bottom transparent;
+    height: 4px;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-top-right {
+    background: url("images/jo_light_table_small_top_right.png") no-repeat scroll left bottom transparent;
+    height: 3px;
+    width: 4px;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-mid-left {
+    background: url("images/jo_light_table_small_mid_left.png") repeat-y scroll right 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-mid-mid {
+    padding: 6px;
+    background: none repeat scroll 0 0 #FFFFFF;
+}
+#jofacebookgallery div.jofacebookgallery-image {
+    position: relative;
+}
+#jofacebookgallery div.jofacebookgallery-image a {
+    display: block;
+}
+#jofacebookgallery .jofacebookgallery-zoom {
+    height: 18px;
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    width: 20px;
+}
+#jofacebookgallery div.jofacebookgallery-zoom img {
+    border: 0 none;
+}
+#jofacebookgallery img{
+	max-width: none;
+}
+
+#jofacebookgallery table{
+	max-width: none;
+}
+#jofacebookgallery table tr:hover td{
+	background: none;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-mid-right {
+    background: url("images/jo_light_table_small_mid_right.png") repeat-y scroll 0 0 transparent;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-bottom-left {
+    background: url("images/jo_light_table_small_bottom_left.png") no-repeat scroll right top transparent;
+    height: 5px;
+    width: 4px;
+}
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-bottom-mid {
+    background: url("images/jo_light_table_small_bottom_mid.png") repeat-x scroll 0 0 transparent;
+    height: 5px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-med td.jofacebookgallery-td-bottom-right {
+    background: url("images/jo_light_table_small_bottom_right.png") no-repeat scroll left top transparent;
+    height: 5px;
+    width: 4px;
+}
+/*Photo*/
+#jofacebookgallery div.jofacebookgallery-image-wrapper {
+    position: relative;
+}
+#jofacebookgallery table.jofacebookgallery-table-big {
+    margin: 0 auto;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-big td.jofacebookgallery-td-mid-left {
+    background: url("images/jo_light_table_big_shaddow.png") no-repeat scroll 0 10px transparent;
+    width: 18px;
+}
+
+#jofacebookgallery table.jofacebookgallery-table-big td.jofacebookgallery-td-mid-mid {
+    border: 1px solid #CCCCCC;
+    padding: 5px;
+}
+
+#jofacebookgallery table.jofacebookgallery-image-info {
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 100%;
+}
+
+#jofacebookgallery table.jofacebookgallery-image-info td.jofacebookgallery-image-prev, #jofacebookgallery table.jofacebookgallery-image-info td.jofacebookgallery-image-next {
+    width: 27%;
+}
+#jofacebookgallery table.jofacebookgallery-image-info td {
+    padding: 3px;
+    vertical-align: top;
+}
+
+#jofacebookgallery table.jofacebookgallery-image-info td.jofacebookgallery-image-prev a {
+    background: url("images/jo_light_item_prev_icon.png") no-repeat scroll 0 center transparent;
+    display: block;
+    padding-left: 35px;
+}
+#jofacebookgallery table.jofacebookgallery-image-info td.jofacebookgallery-image-next a {
+    background: url("images/jo_light_item_next_icon.png") no-repeat scroll right center transparent;
+    display: block;
+    padding-right: 35px;
+}
+#jo-album-list{
+	width: 100%;
+}
+/*Social Share*/
+.sharefacebook,
+.sharetwitter,
+.sharelinkedin,
+.sharegoogle{
+	float: left;
+	margin: 0 5px;
+}
+.jofacebookgallery-share{
+	float: right;
+	padding: 5px 0;
+}
+/*Comment*/
+#jocommentphoto{
+    content: ".";
+    display: block;
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background-color: rgba(190, 190, 190, 0.2);
+    border-color: #E9E9E9;
+    border-image: none;
+    border-style: solid;
+    border-width: 1px 0;
+    padding: 7px 10px 7px 69px;
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+}
+
+#jocommentphoto .profileimg{
+    background-color: #DDDDDD;
+    left: 10px;
+    margin: 2px 0 0;
+    padding: 0 !important;
+    position: absolute;
+}
+.commentinnerWrap{
+    overflow: hidden;
+}
+.commentinnerWrap .jocomemnttextarea{
+	width: 99%;
+}
+
+.fbcommentbutton{
+	float: right;
+	text-decoration: none;
+	background: #5A74A8;
+	border-color: #29447E #29447E #1A356E;
+	cursor: pointer;
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 13px;
+    padding: 2px 6px;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: top;
+    white-space: nowrap;
+}
+.fbcommentbutton a.jologinfb, .fbcommentbutton a.jologinfb:hover, .fbcommentbutton a.jologinfb:visited,
+.fbcommentbutton .comment_button{
+	background: none;
+    border: 0 none;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    font-family: tahoma,verdana,arial,sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 13px;
+    margin: 0;
+    padding: 1px 0 2px;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.jopost{
+	margin-top: 5px;
+}
+
+#jocommentList{
+    padding: 0px !important;
+    margin: 0px !important;
+    list-style-type: none;
+}
+#jocommentList li.commentlist{
+	-moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    border-color: #E2E2E2;
+    border-image: none;
+    border-style: solid;
+    border-width: 1px 0 0;
+    clear: both;
+    padding-bottom: 0;
+    padding-top: 10px;	
+    list-style-type: none;
+}
+
+.commentlistwrap:after {
+    clear: both;
+    content: ".";
+    display: block;
+    font-size: 0;
+    height: 0;
+    line-height: 0;
+    visibility: hidden;
+}
+.postactor {
+    background-color: #EDEDED;
+    margin-bottom: 8px;
+    margin-right: 11px;
+    float: left;
+}
+a.commentlistname{
+	color: #3B5998;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+}
+.commentpostText{
+    color: #1A1A1A;
+    line-height: 14px;
+    margin: 0 28px 5px 0;
+}
+#commentmore{
+	text-align: center;
+	margin-top: 5px;
+}
+#commentmore a.showcommentmore:active,
+#commentmore a.showcommentmore {
+    background-color: #EDEFF4;
+    border: 1px solid #D8DFEA;
+    padding: 8px;
+    color: #3B5998;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+}
+#commentmore a.showcommentmore:hover{
+	  background: #D8DFEA;
+	  color: #3B5998;
+}
+.johidecomment{
+	display: none;
+}
+.jofacebookgallery-desc{
+	margin:5px 0 5px 0;
+	overflow: hidden;	
+	width: 100%;
+}

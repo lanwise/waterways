@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.0" client="site" method="upgrade">
+	<name>MOD_JO_FACEBOOKGALLERY</name>
+	<author>http://www.joomcore.com/</author>
+	<creationDate>1th November, 2012</creationDate>
+	<copyright>http://www.joomcore.com. All rights reserved.</copyright>
+	<authorEmail>contact@joomcore.com</authorEmail>
+	<authorUrl>http://www.joomcore.com/</authorUrl>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>3.0</version>
+	<description>MOD_JO_FACEBOOKGALLERY_XML_DESCRIPTION</description>
+	<files>
+		<filename module="mod_jo_facebookgallery">mod_jo_facebookgallery.php</filename>
+		<folder>css</folder>
+		<folder>js</folder>
+		<folder>images</folder>
+		<folder>language</folder>
+		<folder>tmpl</folder>		
+		<filename>helper.php</filename>
+		<filename>index.html</filename>
+	</files>
+	<help key="JHELP_EXTENSIONS_MODULE_MANAGER_JOOMCORE" />
+	<config>
+		
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="/administrator/components/com_jofacebookgallery/models/fields">
+				<field name="moduleclass_sfx" type="text" default="" label="Module Class Suffix" description="PARAMMODULECLASSSUFFIX" />
+				
+				<field name="loadjquery" type="radio" class="btn-group" default="1" label="MOD_JO_FACEBOOKGALLERY_LOADJQUERY"   description="MOD_JO_FACEBOOKGALLERY_LOADJQUERY_DESC" >
+					   <option value="1">Yes</option>
+					   <option value="0">No</option>
+				</field>
+				
+				<field	name="album_id" type="albums"
+					label="MOD_JO_FACEBOOKGALLERY_SELECT_ALBUM"
+					description="MOD_JO_FACEBOOKGALLERY_SELECT_ALBUM_DESC"
+				/>
+				
+				<field name="orderby" type="list" default="ordering" label="MOD_JO_FACEBOOKGALLERY_ORDER_BY"   description="MOD_JO_FACEBOOKGALLERY_ORDER_BY_DESC">
+					   <option value="ordering">Ordering</option>
+					   <option value="created">Created</option>
+				</field>
+				
+				<field name="ordertype" type="list" default="ASC" label="MOD_JO_FACEBOOKGALLERY_ORDER_TYPE"   description="MOD_JO_FACEBOOKGALLERY_ORDER_TYPE">
+					<option value="ASC">Ascending</option>
+					<option value="DESC">Descending</option>
+				</field>
+				
+				<field name="rows" type="text" default="2" label="MOD_JO_FACEBOOKGALLERY_ROWS" description="MOD_JO_FACEBOOKGALLERY_ROWS" />
+				<field name="imgonrow" type="text" default="3" label="MOD_JO_FACEBOOKGALLERY_IMGOFROW" description="MOD_JO_FACEBOOKGALLERY_IMGOFROW_DESC" />
+				
+				<field name="thumbwidth" type="text" default="100" label="MOD_JO_FACEBOOKGALLERY_THUMBWIDTH" description="MOD_JO_FACEBOOKGALLERY_THUMBWIDTH_DESC" />
+				<field name="thumbheight" type="text" default="100" label="MOD_JO_FACEBOOKGALLERY_THUMBHEIGHT" description="MOD_JO_FACEBOOKGALLERY_THUMBHEIGHT_DESC" />
+				
+				<field name="getsizethumb" type="list" default="p130x130" label="MOD_JO_FACEBOOKGALLERY_GETSIZETHUM"   description="MOD_JO_FACEBOOKGALLERY_GETSIZETHUM_DESC">
+					   <option value="1">Default</option>
+					   <option value="p50x50">P50x50</option>
+					   <option value="p130x130">P130x130</option>
+					   <option value="p206x206">P206x206</option>
+					   <option value="p320x320">P320x320</option>
+					   <option value="p480x480">P480x480</option>
+				</field>
+				
+				<field name="model" type="list" default="disperse" label="MOD_JO_FACEBOOKGALLERY_MODEL"   description="MOD_JO_FACEBOOKGALLERY_MODEL">
+					   <option value="def">Def</option>
+					   <option value="fade">Fade</option>
+					   <option value="seqfade">Seqfade</option>
+					   <option value="showhide">Showhide</option>
+					   <option value="disperse">Disperse</option>
+					   <option value="rows">Rows</option>
+				</field>
+				
+				<field name="easing" type="list" default="jswing" label="MOD_JO_FACEBOOKGALLERY_EASING"   description="MOD_JO_FACEBOOKGALLERY_EASING_DESC">
+					<option value="jswing">jswing</option>
+					<option value="def">def</option>
+					<option value="easeInQuad">easeInQuad</option>
+					<option value="easeOutQuad">easeOutQuad</option>
+					<option value="easeInOutQuad">easeInOutQuad</option>
+					<option value="easeInCubic">easeInCubic</option>
+					<option value="easeOutCubic">easeOutCubic</option>
+					<option value="easeInOutCubic">easeInOutCubic</option>
+					<option value="easeInQuart">easeInQuart</option>
+					<option value="easeOutQuart">easeOutQuart</option>
+					<option value="easeInOutQuart">easeInOutQuart</option>
+					<option value="easeInQuint">easeInQuint</option>
+					<option value="easeOutQuint">easeOutQuint</option>
+					<option value="easeInOutQuint">easeInOutQuint</option>
+					<option value="easeInSine">easeInSine</option>
+					<option value="easeOutSine">easeOutSine</option>
+					<option value="easeInOutSine">easeInOutSine</option>
+					<option value="easeInExpo">easeInExpo</option>
+					<option value="easeOutExpo">easeOutExpo</option>
+					<option value="easeInOutExpo">easeInOutExpo</option>
+					<option value="easeInCirc">easeInCirc</option>
+					<option value="easeOutCirc">easeOutCirc</option>
+					<option value="easeInOutCirc">easeInOutCirc</option>
+					<option value="easeInElastic">easeInElastic</option>
+					<option value="easeOutElastic">easeOutElastic</option>
+					<option value="easeInOutElastic">easeInOutElastic</option>
+					<option value="easeInBack">easeInBack</option>
+					<option value="easeOutBack">easeOutBack</option>
+					<option value="easeInOutBack">easeInOutBack</option>
+					<option value="easeInBounce">easeInBounce</option>
+					<option value="easeOutBounce">easeOutBounce</option>
+					<option value="easeInOutBounce">easeInOutBounce</option>
+				</field>
+				
+				<field name="speed" type="text" default="500" label="MOD_JO_FACEBOOKGALLERY_SPEED" description="MOD_JO_FACEBOOKGALLERY_SPEED_DESC" />				
+				
+				
+				<field name="shownav" type="radio" class="btn-group" default="0" label="MOD_JO_FACEBOOKGALLERY_SHOWNAV"   description="MOD_JO_FACEBOOKGALLERY_SHOWNAV_DESC" >
+					   <option value="1">Yes</option>
+					   <option value="0">No</option>
+				</field>
+				
+				<field name="auto" type="radio" class="btn-group" default="1" label="MOD_JO_FACEBOOKGALLERY_AUTO"   description="MOD_JO_FACEBOOKGALLERY_AUTO_DESC" >
+					   <option value="1">Yes</option>
+					   <option value="0">No</option>
+				</field>
+				<field name="timeout" type="text" default="4000" label="MOD_JO_FACEBOOKGALLERY_TIMEOUT" description="MOD_JO_FACEBOOKGALLERY_TIMEOUT_DESC" />
+				
+				
+			</fieldset>
+		</fields>
+	</config>
+</extension>	
+	

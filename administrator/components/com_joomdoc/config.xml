@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Joomla 1.6.x  -->
+	<fieldset name="general" label="JOOMDOC_GENERAL" description="" addfieldpath="/administrator/components/com_joomdoc/models/fields">
+		<field name="docroot" type="text" label="JOOMDOC_DOCUMENT_ROOT"
+			description="JOOMDOC_DOCUMENT_ROOT_DESC" default="/home/storage/9/65/9c/lanwise/public_html/waterways/documents" size="60" />
+        <field name="download_id" type="text" label="JOOMDOC_DOWNLOAD_ID"
+            description="JOOMDOC_DOWNLOAD_ID_DESC" default="" size="32" />
+        <field name="file_deleting" type="list" default="1" label="JOOMDOC_FILE_DELETING" description="JOOMDOC_FILE_DELETING_DESC">
+            <option value="0">JOOMDOC_FORCE_DELETING</option>
+            <option value="1">JOOMDOC_TRASH_DELETING</option>
+        </field>
+            
+        <!-- 
+        <field name="document_layout" type="list" default="0" label="JOOMDOC_DOCUMENT_LAYOUT" description="JOOMDOC_DOCUMENT_LAYOUT_DESC">
+            <option value="0">JOOMDOC_DETAILED_LIST_LAYOUT</option>
+            <option value="1">JOOMDOC_SIMPLE_LIST_LAYOUT</option>
+            <option value="2">JOOMDOC_ICONS_LAYOUT</option>
+        </field>
+         -->
+         
+                          
+        <field name="use_search" type="radio" default="0" label="JOOMDOC_USE_SEARCH" description="JOOMDOC_USE_SEARCH_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="use_explorer" type="radio" default="1" label="JOOMDOC_USE_EXPLORER" description="JOOMDOC_USE_EXPLORER_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="folders_first_site" type="radio" default="0" label="JOOMDOC_FOLDERS_FIRST_SITE" description="JOOMDOC_JOOMDOC_FOLDERS_FIRST_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="folders_first_admin" type="radio" default="0" label="JOOMDOC_FOLDERS_FIRST_ADMIN" description="JOOMDOC_JOOMDOC_FOLDERS_FIRST_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+		<field name="" description="" type="spacer" />
+        <field name="" description="" type="spacer" />
+        <field name="default_description" type="editor"
+			label="JOOMDOC_DEFAULT_DESCRIPTION" description="JOOMDOC_DEFAULT_DESCRIPTION_DESC"
+			default="JoomDOC is Joomla! document management component for managing documents and publishing them online." buttons="false" filter="safehtml" width="70%"/>
+	</fieldset>
+    <fieldset name="versioning" label="JOOMDOC_VERSIONING" addfieldpath="/administrator/components/com_joomdoc/models/fields">
+            </fieldset>
+    <fieldset name="display" label="JOOMDOC_DISPLAY">
+        <field name="icon_theme" type="modal_icons" label="JOOMDOC_ICON_THEME" description="JOOMDOC_ICON_THEME_DESC" default="default" />
+        <field name="icon_theme_backend" type="modal_icons" default="default" label="JOOMDOC_ICO_THEME" description="JOOMDOC_ICO_THEME_DESC" />
+        <field name="display_favorite" type="radio" default="1" label="JOOMDOC_DISPLAY_FAVORITE" description="JOOMDOC_DISPLAY_FAVORITE_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="display_signature" type="radio" default="1" label="JOOMDOC_DISPLAY_SIGNATURE" description="JOOMDOC_DISPLAY_SIGNATURE_DESC" >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+    </fieldset>
+    <fieldset name="metadata" label="JOOMDOC_METADATA">
+        <field name="default_title" type="text" label="JOOMDOC_DEFAULT_TITLE"
+            description="JOOMDOC_DEFAULT_TITLE_DESC" default="JoomDOC" size="60" />
+        <field name="explorer_root" type="text" default="Documents" label="JOOMDOC_EXPLORER_ROOT" description="JOOMDOC_EXPLORER_ROOT_DESC" size="60" />
+        <field name="download_id" type="text" label="JOOMDOC_DOWNLOAD_ID"
+			description="JOOMDOC_DOWNLOAD_ID_DESC" default="" size="32" />        
+		<field name="default_title" type="text" label="JOOMDOC_DEFAULT_TITLE"
+			description="JOOMDOC_DEFAULT_TITLE_DESC" default="JoomDOC" size="60" />
+        <field name="default_metakeywords" type="textarea" label="JOOMDOC_METAKEYWORDS" description="JOOMDOC_METAKEYWORDS_DESC" rows="2" cols="80" default="JoomDOC,ARTIO,Documents,Joomla" />
+        <field name="default_metadescription" type="textarea" label="JOOMDOC_METADESCRIPTION" description="JOOMDOC_METADESCRIPTION_DESC" rows="8" cols="80" default="JoomDOC is Joomla! document management component for managing documents and publishing them online." />
+    </fieldset>
+	<fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL"
+		description="JCONFIG_PERMISSIONS_DESC">
+		<field name="rules" type="rules" label="JCONFIG_PERMISSIONS_LABEL"
+			class="inputbox" validate="rules" filter="rules" component="com_joomdoc"
+			section="component" />
+	</fieldset>
+    </config>

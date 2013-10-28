@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="List category" option="Show list category">
+		<help
+			key="JHELP_MENUS_MENU_ITEM_JOFACEBOOKGALLERY_CATEGORY"
+		/>
+		<message>
+			<![CDATA[This view display category]]>
+		</message>
+	</layout>
+
+	<!-- Add fields to the request variables for the layout. -->
+	
+	<fields name="params" addfieldpath="/administrator/components/com_jofacebookgallery/models/fields">
+		<fieldset name="basic" label="JGLOBAL_CATEGORY_OPTIONS">
+			<field name="fbcategories" type="fcategories" default="" label="Select categories"
+			description="Select categories"
+			required="true"
+			 />		
+		</fieldset>
+	</fields>
+</metadata>
